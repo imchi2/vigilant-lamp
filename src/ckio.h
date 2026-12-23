@@ -6,7 +6,7 @@ typedef enum
     CKIO_FEED = 0x01, /* Kitty interactions */
     CKIO_PLAY = 0x02,
     CKIO_SLEEP = 0x03,
-    CKIO_PET = 0x04,
+    CKIO_TOUCH = 0x04,
     CKIO_WAIT = 0x05,
     CKIO_STATUS = 0x10, /* Information */
     CKIO_HELP = 0x11,
@@ -22,7 +22,7 @@ typedef enum
  *
  * @return CKIO_user_action
  */
-CKIO_user_action CKIO_get_user_input(void);
+CKIO_user_action CKIO_get_user_action(void);
 
 // TODO: write a function to wrap fwrite
 // ? use the same shape as the function you're going to wrap
